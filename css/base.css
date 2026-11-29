@@ -1,13 +1,13 @@
 /* ===== Color Palette & Design Tokens ===== */
 :root {
-  --bg: #030407;
-  --bg-soft: #0a0d16;
-  --cobalt: #1558c9;
-  --cobalt-glow: rgba(21, 88, 201, 0.5);
-  --lime: #d4ff24;
-  --lime-glow: rgba(212, 255, 36, 0.35);
-  --text: #eef1f8;
-  --text-muted: #9aa4bd;
+  --bg: #211C20;
+  --bg-soft: #352B32;
+  --rose: #D99BA7;
+  --rose-glow: rgba(217, 155, 167, 0.5);
+  --blush: #EACBD0;
+  --blush-glow: rgba(234, 203, 208, 0.35);
+  --text: #FAF3F2;
+  --text-muted: #C9B8BD;
   --border: rgba(255, 255, 255, 0.08);
     --font-body: 'Inter', system-ui, sans-serif;
   --font-heading: 'Space Grotesk', system-ui, sans-serif;
@@ -43,7 +43,7 @@ a {
 }
 
 ::selection {
-  background: var(--lime);
+  background: var(--blush);
   color: var(--bg);
 }
 /* ===== Typography ===== */
@@ -74,7 +74,7 @@ p {
 }
 /* ===== Hero & Section Text ===== */
 .hero-greeting {
-  color: var(--lime);
+  color: var(--blush);
   font-weight: 500;
   letter-spacing: 0.15em;
   text-transform: uppercase;
@@ -82,7 +82,7 @@ p {
 }
 
 .hero-name {
-  background: linear-gradient(90deg, var(--text), var(--cobalt));
+  background: linear-gradient(90deg, var(--text), var(--rose));
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;

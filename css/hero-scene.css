@@ -35,9 +35,9 @@
 .cube-face {
   position: absolute;
   inset: 0;
-  border: 1.5px solid var(--cobalt);
-  background: rgba(21, 88, 201, 0.1);
-  box-shadow: inset 0 0 30px rgba(21, 88, 201, 0.4), 0 0 24px var(--cobalt-glow);
+  border: 1.5px solid var(--rose);
+  background: rgba(217, 155, 167, 0.1);
+  box-shadow: inset 0 0 30px rgba(217, 155, 167, 0.4), 0 0 24px var(--rose-glow);
 }
 
 .cube-face.front  { transform: translateZ(calc(var(--s) / 2)); }
@@ -53,9 +53,9 @@
 }
 
 .cube-core .cube-face {
-  border-color: var(--lime);
-  background: rgba(212, 255, 36, 0.12);
-  box-shadow: inset 0 0 18px rgba(212, 255, 36, 0.35), 0 0 20px var(--lime-glow);
+  border-color: var(--blush);
+  background: rgba(234, 203, 208, 0.12);
+  box-shadow: inset 0 0 18px rgba(234, 203, 208, 0.35), 0 0 20px var(--blush-glow);
 }
 
 @keyframes cube-spin {
@@ -76,8 +76,8 @@
   top: 50%;
   left: 50%;
   border-radius: 50%;
-  border: 2px solid rgba(21, 88, 201, 0.7);
-  box-shadow: 0 0 20px var(--cobalt-glow), inset 0 0 20px rgba(21, 88, 201, 0.25);
+  border: 2px solid rgba(217, 155, 167, 0.7);
+  box-shadow: 0 0 20px var(--rose-glow), inset 0 0 20px rgba(217, 155, 167, 0.25);
 }
 
 /* a glowing lime dot that rides around each ring */
@@ -90,8 +90,8 @@
   height: 14px;
   margin-left: -7px;
   border-radius: 50%;
-  background: var(--lime);
-  box-shadow: 0 0 16px var(--lime), 0 0 34px var(--lime-glow);
+  background: var(--blush);
+  box-shadow: 0 0 16px var(--blush), 0 0 34px var(--blush-glow);
 }
 
 .ring-1 {
@@ -105,14 +105,14 @@
   width: 390px;
   height: 390px;
   margin: -195px 0 0 -195px;
-  border-color: rgba(212, 255, 36, 0.35);
-  box-shadow: 0 0 20px var(--lime-glow);
+  border-color: rgba(234, 203, 208, 0.35);
+  box-shadow: 0 0 20px var(--blush-glow);
   animation: ring-b 14s linear infinite;
 }
 
 .ring-2::after {
-  background: var(--cobalt);
-  box-shadow: 0 0 16px var(--cobalt), 0 0 34px var(--cobalt-glow);
+  background: var(--rose);
+  box-shadow: 0 0 16px var(--rose), 0 0 34px var(--rose-glow);
 }
 
 @keyframes ring-a {
@@ -136,8 +136,8 @@
   width: 34px;
   height: 34px;
   border-radius: 50%;
-  background: radial-gradient(circle at 30% 30%, #f3ffb0, var(--lime));
-  box-shadow: 0 0 30px var(--lime-glow);
+  background: radial-gradient(circle at 30% 30%, #f3ffb0, var(--blush));
+  box-shadow: 0 0 30px var(--blush-glow);
   animation: bob 5s ease-in-out infinite;
 }
 
@@ -147,8 +147,8 @@
   width: 20px;
   height: 20px;
   border-radius: 50%;
-  background: radial-gradient(circle at 30% 30%, #7aa8ff, var(--cobalt));
-  box-shadow: 0 0 24px var(--cobalt-glow);
+  background: radial-gradient(circle at 30% 30%, #7aa8ff, var(--rose));
+  box-shadow: 0 0 24px var(--rose-glow);
   animation: bob 6.5s ease-in-out infinite reverse;
 }
 
@@ -157,8 +157,8 @@
   right: 4%;
   width: 40px;
   height: 40px;
-  border: 2px solid var(--lime);
-  box-shadow: 0 0 18px var(--lime-glow);
+  border: 2px solid var(--blush);
+  box-shadow: 0 0 18px var(--blush-glow);
   animation: bob-spin 8s ease-in-out infinite;
 }
 

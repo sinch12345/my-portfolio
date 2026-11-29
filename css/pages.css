@@ -29,7 +29,7 @@
 }
 
 .nav-links a.active {
-  color: var(--lime);
+  color: var(--blush);
 }
 
 .nav-links a.active::after {

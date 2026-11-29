@@ -3,7 +3,7 @@
   position: fixed;
   inset: 0;
   z-index: 200;
-  background: rgba(3, 4, 7, 0.72);
+  background: rgba(33, 28, 32, 0.72);
   backdrop-filter: blur(6px);
   -webkit-backdrop-filter: blur(6px);
   opacity: 0;
@@ -20,9 +20,9 @@
   height: 100%;
   padding: 4rem 2.5rem 3rem;
   overflow-y: auto;
-  background: linear-gradient(160deg, #0b1020, var(--bg) 60%);
-  border-left: 1px solid var(--cobalt);
-  box-shadow: -30px 0 80px var(--cobalt-glow);
+  background: linear-gradient(160deg, #2A2228, var(--bg) 60%);
+  border-left: 1px solid var(--rose);
+  box-shadow: -30px 0 80px var(--rose-glow);
   transform: translateX(100%);
   visibility: hidden;
   transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0s 0.6s;
@@ -55,7 +55,7 @@ body.panel-open .project-panel {
   font-size: 1.1rem;
   color: var(--text);
   background: none;
-  border: 1.5px solid var(--cobalt);
+  border: 1.5px solid var(--rose);
   border-radius: 50%;
   cursor: pointer;
   transition: transform 0.4s ease, background 0.3s ease, color 0.3s ease;
@@ -63,12 +63,12 @@ body.panel-open .project-panel {
 
 .panel-close:hover {
   transform: rotate(90deg);
-  background: var(--lime);
+  background: var(--blush);
   color: var(--bg);
-  border-color: var(--lime);
+  border-color: var(--blush);
 }
 .panel-label {
-  color: var(--lime);
+  color: var(--blush);
   font-size: 0.8rem;
   font-weight: 600;
   letter-spacing: 0.15em;
@@ -78,7 +78,7 @@ body.panel-open .project-panel {
 .panel-title {
   margin-top: 0.6rem;
   font-size: clamp(2.2rem, 6vw, 3.2rem);
-  background: linear-gradient(90deg, var(--text), var(--cobalt));
+  background: linear-gradient(90deg, var(--text), var(--rose));
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -105,7 +105,7 @@ body.panel-open .project-panel {
   font-weight: 500;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--lime);
+  color: var(--blush);
   margin-bottom: 0.8rem;
 }
 
@@ -119,7 +119,7 @@ body.panel-open .project-panel {
   content: "▹";
   position: absolute;
   left: 0;
-  color: var(--cobalt);
+  color: var(--rose);
 }
 
 .stat-grid {
@@ -132,15 +132,15 @@ body.panel-open .project-panel {
   padding: 1.1rem;
   border: 1px solid var(--border);
   border-radius: 16px;
-  background: rgba(21, 88, 201, 0.1);
+  background: rgba(217, 155, 167, 0.1);
 }
 
 .stat strong {
   display: block;
   font-family: var(--font-heading);
   font-size: 2rem;
-  color: var(--lime);
-  text-shadow: 0 0 20px var(--lime-glow);
+  color: var(--blush);
+  text-shadow: 0 0 20px var(--blush-glow);
 }
 
 .stat span {
@@ -158,7 +158,7 @@ body.panel-open .project-panel {
   padding: 0.35rem 0.9rem;
   font-size: 0.85rem;
   color: var(--text);
-  border: 1px solid var(--cobalt);
+  border: 1px solid var(--rose);
   border-radius: 999px;
 }
 

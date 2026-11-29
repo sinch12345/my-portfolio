@@ -5,7 +5,7 @@ header {
   left: 0;
   width: 100%;
   z-index: 100;
-    background: rgba(3, 4, 7, 0.6);
+    background: rgba(33, 28, 32, 0.6);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--border);
@@ -39,7 +39,7 @@ nav {
 }
 
 .nav-links a:hover {
-  color: var(--lime);
+  color: var(--blush);
 }
 
 .nav-links a {
@@ -54,8 +54,8 @@ nav {
   bottom: 0;
   width: 0;
   height: 2px;
-  background: var(--lime);
-  box-shadow: 0 0 8px var(--lime-glow);
+  background: var(--blush);
+  box-shadow: 0 0 8px var(--blush-glow);
   transition: width 0.3s ease;
 }
 
@@ -96,31 +96,31 @@ main section {
   padding: 0.85rem 1.8rem;
   margin-right: 0.75rem;
   margin-bottom: 0.75rem;
-  background: var(--lime);
+  background: var(--blush);
   color: var(--bg);
   font-weight: 600;
   font-size: 0.95rem;
   border-radius: 999px;
-  border: 2px solid var(--lime);
-  box-shadow: 0 0 20px var(--lime-glow);
+  border: 2px solid var(--blush);
+  box-shadow: 0 0 20px var(--blush-glow);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .btn:hover {
   transform: translateY(-3px);
-  box-shadow: 0 0 35px var(--lime-glow);
+  box-shadow: 0 0 35px var(--blush-glow);
 }
 
 .btn-outline {
   background: transparent;
   color: var(--text);
-  border: 2px solid var(--cobalt);
-  box-shadow: 0 0 20px var(--cobalt-glow);
+  border: 2px solid var(--rose);
+  box-shadow: 0 0 20px var(--rose-glow);
 }
 
 .btn-outline:hover {
-  background: var(--cobalt);
-  box-shadow: 0 0 35px var(--cobalt-glow);
+  background: var(--rose);
+  box-shadow: 0 0 35px var(--rose-glow);
 }
 
 .btn:active {

@@ -14,15 +14,15 @@
 .cursor-dot {
   width: 8px;
   height: 8px;
-  background: var(--lime);
-  box-shadow: 0 0 14px var(--lime), 0 0 30px var(--lime-glow);
+  background: var(--blush);
+  box-shadow: 0 0 14px var(--blush), 0 0 30px var(--blush-glow);
 }
 
 .cursor-ring {
   width: 40px;
   height: 40px;
-  border: 1.5px solid var(--cobalt);
-  box-shadow: 0 0 20px var(--cobalt-glow), inset 0 0 12px rgba(21, 88, 201, 0.3);
+  border: 1.5px solid var(--rose);
+  box-shadow: 0 0 20px var(--rose-glow), inset 0 0 12px rgba(217, 155, 167, 0.3);
   transition: opacity 0.3s ease, width 0.3s ease, height 0.3s ease,
               border-color 0.3s ease, background 0.3s ease;
 }
@@ -44,9 +44,9 @@
 .cursor-hover .cursor-ring {
   width: 68px;
   height: 68px;
-  border-color: var(--lime);
-  background: rgba(212, 255, 36, 0.08);
-  box-shadow: 0 0 25px var(--lime-glow);
+  border-color: var(--blush);
+  background: rgba(234, 203, 208, 0.08);
+  box-shadow: 0 0 25px var(--blush-glow);
 }
 
 .cursor-down .cursor-ring {

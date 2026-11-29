@@ -149,7 +149,7 @@ const interactiveSelector = "a, button, .btn, .skill-card, .project-row, .panel-
       spark.style.top = `${e.clientY}px`;
       spark.style.setProperty("--dx", `${Math.cos(angle) * distance}px`);
       spark.style.setProperty("--dy", `${Math.sin(angle) * distance}px`);
-      spark.style.background = i % 2 === 0 ? "var(--lime)" : "var(--cobalt)";
+      spark.style.background = i % 2 === 0 ? "var(--blush)" : "var(--rose)";
       document.body.appendChild(spark);
       spark.addEventListener("animationend", () => spark.remove());
     }
@@ -174,7 +174,7 @@ const interactiveSelector = "a, button, .btn, .skill-card, .project-row, .panel-
     dot.className = "trail-dot";
     dot.style.left = `${e.clientX}px`;
     dot.style.top = `${e.clientY}px`;
-    dot.style.background = trailToggle ? "var(--lime)" : "var(--cobalt)";
+    dot.style.background = trailToggle ? "var(--blush)" : "var(--rose)";
     trailToggle = !trailToggle;
     document.body.appendChild(dot);
     dot.addEventListener("animationend", () => dot.remove());

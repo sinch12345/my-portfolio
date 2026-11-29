@@ -25,3 +25,57 @@ body {
   background-image: radial-gradient(rgba(27, 26, 23, 0.09) 1.2px, transparent 1.2px);
   background-size: 22px 22px;
 }
+/* --- Navbar --- */
+header { background: rgba(255, 246, 229, 0.88); border-bottom: 2px solid var(--ink); }
+.logo { color: var(--ink); font-weight: 800; }
+.nav-links a { color: var(--ink); font-weight: 500; }
+.nav-links a:hover,
+.nav-links a.active { color: var(--rose); }
+.nav-links a::after { background: var(--rose); box-shadow: none; height: 3px; }
+
+/* --- Hero text --- */
+.hero-greeting {
+  display: inline-block;
+  padding: 0.35rem 1rem;
+  color: var(--ink);
+  background: var(--blush);
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  box-shadow: 3px 3px 0 var(--ink);
+}
+
+.hero-name {
+  background: none;
+  -webkit-background-clip: border-box;
+  background-clip: border-box;
+  color: var(--ink);
+  font-weight: 800;
+}
+
+.hero-title { color: var(--rose); font-weight: 700; }
+
+.section-title { color: var(--ink); font-weight: 800; }
+.section-title::after {
+  content: "";
+  display: block;
+  width: 90px;
+  height: 8px;
+  margin-top: 0.7rem;
+  background: var(--rose);
+  border: 2px solid var(--ink);
+  border-radius: 99px;
+}
+
+/* --- Buttons: pressable stickers --- */
+.btn {
+  background: var(--rose);
+  color: #fff;
+  border: 2.5px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+}
+.btn:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--ink); }
+
+.btn-outline { background: var(--bg-soft); color: var(--ink); }
+.btn-outline:hover { background: var(--blush); box-shadow: 6px 6px 0 var(--ink); }
+
+.btn:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 var(--ink); }

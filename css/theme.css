@@ -35,3 +35,13 @@ header { background: rgba(6, 18, 54, 0.55); }
   background: var(--lime);
   box-shadow: 0 0 18px var(--lime-glow);
 }
+.skill-card {
+  background: linear-gradient(145deg, rgba(46, 118, 255, 0.3), rgba(13, 33, 102, 0.7));
+  border-color: rgba(120, 170, 255, 0.28);
+}
+
+.project-num      { -webkit-text-stroke: 1.5px #6ea3ff; }
+.btn-outline      { border-color: #5b9bff; }
+.cube-face        { border-color: #5b9bff; }
+.stat             { background: rgba(46, 118, 255, 0.18); }
+.project-panel    { background: linear-gradient(160deg, #0f2670, var(--bg) 65%); }

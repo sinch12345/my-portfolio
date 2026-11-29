@@ -985,3 +985,57 @@ body.panel-open .panel-content > *:nth-child(8) { animation-delay: 0.74s; }
 
 .cube       { animation: cube-spin 18s linear infinite; }
 .cube-core  { animation: core-spin 9s linear infinite; }
+
+.ring {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  border-radius: 50%;
+  border: 2px solid rgba(21, 88, 201, 0.7);
+  box-shadow: 0 0 20px var(--cobalt-glow), inset 0 0 20px rgba(21, 88, 201, 0.25);
+}
+
+/* a glowing lime dot that rides around each ring */
+.ring::after {
+  content: "";
+  position: absolute;
+  top: -7px;
+  left: 50%;
+  width: 14px;
+  height: 14px;
+  margin-left: -7px;
+  border-radius: 50%;
+  background: var(--lime);
+  box-shadow: 0 0 16px var(--lime), 0 0 34px var(--lime-glow);
+}
+
+.ring-1 {
+  width: 320px;
+  height: 320px;
+  margin: -160px 0 0 -160px;
+  animation: ring-a 10s linear infinite;
+}
+
+.ring-2 {
+  width: 390px;
+  height: 390px;
+  margin: -195px 0 0 -195px;
+  border-color: rgba(212, 255, 36, 0.35);
+  box-shadow: 0 0 20px var(--lime-glow);
+  animation: ring-b 14s linear infinite;
+}
+
+.ring-2::after {
+  background: var(--cobalt);
+  box-shadow: 0 0 16px var(--cobalt), 0 0 34px var(--cobalt-glow);
+}
+
+@keyframes ring-a {
+  from { transform: rotateX(72deg) rotateZ(0deg); }
+  to   { transform: rotateX(72deg) rotateZ(360deg); }
+}
+
+@keyframes ring-b {
+  from { transform: rotateY(72deg) rotateZ(0deg); }
+  to   { transform: rotateY(72deg) rotateZ(-360deg); }
+}

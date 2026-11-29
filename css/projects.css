@@ -1,0 +1,191 @@
+/* ===== Projects ===== */
+.projects.page {
+  min-height: 100vh;
+  padding-top: 8rem;
+}
+
+.projects-intro {
+  margin-bottom: 3rem;
+  font-size: 1.05rem;
+}
+
+.project-list {
+  border-top: 1px solid var(--border);
+}
+
+.project-row {
+  position: relative;
+  display: grid;
+  grid-template-columns: 100px 1fr auto 64px;
+  align-items: center;
+  gap: 1.5rem;
+  width: 100%;
+  padding: 2rem 1rem;
+  background: none;
+  border: none;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.project-row > * {
+  position: relative;
+  z-index: 1;
+}
+
+.project-num {
+  font-family: var(--font-heading);
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: transparent;
+  -webkit-text-stroke: 1.5px var(--cobalt);
+  transition: color 0.4s ease, -webkit-text-stroke-color 0.4s ease;
+}
+
+.project-name {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: clamp(1.5rem, 3.5vw, 2.4rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.project-tagline {
+  display: block;
+  margin-top: 0.4rem;
+  color: var(--text-muted);
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: flex-end;
+}
+
+.project-tags span {
+  padding: 0.3rem 0.8rem;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  transition: border-color 0.3s ease, color 0.3s ease;
+}
+
+.project-arrow {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  font-size: 1.6rem;
+  color: var(--lime);
+  border: 1.5px solid var(--cobalt);
+  border-radius: 50%;
+  transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1),
+              background 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+}
+.project-row::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(21, 88, 201, 0.28), rgba(212, 255, 36, 0.06));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.project-info,
+.project-num {
+  transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1),
+              color 0.4s ease, -webkit-text-stroke-color 0.4s ease;
+}
+
+.project-row:hover::before,
+.project-row:focus-visible::before {
+  transform: scaleX(1);
+}
+
+.project-row:hover .project-info,
+.project-row:focus-visible .project-info {
+  transform: translateX(16px);
+}
+
+.project-row:hover .project-num,
+.project-row:focus-visible .project-num {
+  color: var(--lime);
+  -webkit-text-stroke-color: var(--lime);
+  text-shadow: 0 0 25px var(--lime-glow);
+}
+
+.project-row:hover .project-tags span {
+  border-color: var(--cobalt);
+  color: var(--text);
+}
+
+.project-row:hover .project-arrow,
+.project-row:focus-visible .project-arrow {
+  transform: rotate(45deg) scale(1.1);
+  background: var(--lime);
+  color: var(--bg);
+  border-color: var(--lime);
+  box-shadow: 0 0 30px var(--lime-glow);
+}
+
+@keyframes row-in {
+  from { opacity: 0; transform: translateX(-60px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+.page.active .project-row {
+  animation: row-in 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.page.active .project-row:nth-child(1) { animation-delay: 0.15s; }
+.page.active .project-row:nth-child(2) { animation-delay: 0.30s; }
+.page.active .project-row:nth-child(3) { animation-delay: 0.45s; }
+.page.active .project-row:nth-child(4) { animation-delay: 0.60s; }
+
+.project-row::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle 260px at var(--mx, 50%) 50%,
+    rgba(212, 255, 36, 0.12),
+    transparent 70%
+  );
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.project-row:hover::after {
+  opacity: 1;
+}
+
+@media (max-width: 760px) {
+  .project-row {
+    grid-template-columns: 56px 1fr 44px;
+    gap: 1rem;
+    padding: 1.5rem 0.5rem;
+  }
+
+  .project-tags {
+    display: none;
+  }
+
+  .project-num {
+    font-size: 2.2rem;
+  }
+
+  .project-arrow {
+    width: 44px;
+    height: 44px;
+    font-size: 1.3rem;
+  }
+}
+

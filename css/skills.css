@@ -1,0 +1,67 @@
+/* ===== Skills Grid ===== */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  perspective: 1000px;
+}
+
+.skill-card {
+  background: linear-gradient(145deg, rgba(21, 88, 201, 0.12), rgba(10, 13, 22, 0.7));
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 1.8rem;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.skill-card h3 {
+  color: var(--lime);
+  margin-bottom: 1rem;
+}
+
+.skill-card li {
+  color: var(--text-muted);
+  padding: 0.3rem 0 0.3rem 1.2rem;
+  position: relative;
+}
+
+.skill-card li::before {
+  content: "▹";
+  position: absolute;
+  left: 0;
+  color: var(--cobalt);
+}
+
+.skill-card {
+  transition: opacity 0.8s ease,
+              transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1),
+              border-color 0.3s ease,
+              box-shadow 0.3s ease;
+                position: relative;
+  overflow: hidden;
+}
+
+.skill-card:hover {
+  border-color: var(--cobalt);
+  box-shadow: 0 0 35px var(--cobalt-glow), inset 0 0 25px rgba(21, 88, 201, 0.15);
+}
+
+.skill-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle 140px at var(--mx, 50%) var(--my, 50%),
+    rgba(212, 255, 36, 0.12),
+    transparent 70%
+  );
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.skill-card:hover::after {
+  opacity: 1;
+}
+

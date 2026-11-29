@@ -183,3 +183,83 @@ header { background: rgba(255, 246, 229, 0.88); border-bottom: 2px solid var(--i
   background: rgba(255, 90, 54, 0.12);
   box-shadow: none;
 }
+/* --- Bold hero --- */
+.hero-name {
+  font-size: clamp(3.4rem, 11vw, 8.5rem);
+  line-height: 0.95;
+  letter-spacing: -0.04em;
+}
+
+.sticker {
+  position: absolute;
+  top: 18%;
+  right: 6%;
+  display: grid;
+  place-items: center;
+  width: 150px;
+  height: 150px;
+  padding: 1rem;
+  text-align: center;
+  font-family: var(--font-heading);
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--ink);
+  background: var(--mint);
+  border: 2.5px solid var(--ink);
+  border-radius: 50%;
+  box-shadow: 5px 5px 0 var(--ink);
+  transform: rotate(12deg);
+  animation: sticker-wobble 4s ease-in-out infinite;
+}
+
+@keyframes sticker-wobble {
+  0%, 100% { transform: rotate(12deg) scale(1); }
+  50%      { transform: rotate(4deg) scale(1.06); }
+}
+
+/* --- Scrolling skills ticker --- */
+.marquee {
+  width: 100%;
+  margin-top: 3.5rem;
+  overflow: hidden;
+  background: var(--blush);
+  border-top: 2.5px solid var(--ink);
+  border-bottom: 2.5px solid var(--ink);
+  transform: rotate(-1.5deg);
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 30s linear infinite;
+}
+
+.marquee-track span {
+  padding: 0.8rem 1.6rem;
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.marquee-track span::after {
+  content: "✦";
+  margin-left: 3.2rem;
+  color: var(--rose);
+}
+
+.marquee:hover .marquee-track { animation-play-state: paused; }
+
+@keyframes marquee {
+  to { transform: translateX(-50%); }
+}
+
+@media (max-width: 760px) {
+  .sticker { width: 110px; height: 110px; font-size: 0.8rem; top: 12%; right: 2%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sticker,
+  .marquee-track { animation: none; }
+}

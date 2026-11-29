@@ -28,6 +28,7 @@ function showPage(id) {
   );
 
   window.scrollTo({ top: 0, behavior: "instant" });
+    document.dispatchEvent(new CustomEvent("pagechange", { detail: id }));
   return true;
 }
 

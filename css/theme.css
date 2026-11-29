@@ -17,3 +17,21 @@ body {
 
 header { background: rgba(6, 18, 54, 0.55); }
 .nav-links a { color: #dbe3f8; }
+
+.orb   { opacity: 0.8; }
+.orb-3 { opacity: 0.35; }
+
+.hero-name {
+  background: linear-gradient(90deg, #ffffff 0%, #8db8ff 50%, var(--lime) 100%);
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 72px;
+  height: 5px;
+  margin-top: 0.8rem;
+  border-radius: 99px;
+  background: var(--lime);
+  box-shadow: 0 0 18px var(--lime-glow);
+}

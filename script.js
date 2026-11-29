@@ -285,3 +285,15 @@ panelOverlay.addEventListener("click", closeProject);
 window.addEventListener("keydown", (e) => {
   if (e.key === "Escape" && document.body.classList.contains("panel-open")) closeProject();
 });
+
+// ===== Hero Scene Mouse Tilt =====
+const sceneInner = document.querySelector(".scene-inner");
+
+if (sceneInner && hasFinePointer && !prefersReducedMotion) {
+  window.addEventListener("mousemove", (e) => {
+    const x = (e.clientX / window.innerWidth - 0.5) * 2;   // -1 to 1
+    const y = (e.clientY / window.innerHeight - 0.5) * 2;  // -1 to 1
+    sceneInner.style.transform =
+      `rotateY(${x * 22}deg) rotateX(${-y * 22}deg)`;
+  });
+}

@@ -1086,3 +1086,25 @@ body.panel-open .panel-content > *:nth-child(8) { animation-delay: 0.74s; }
   0%, 100% { transform: translateY(0) rotate(0deg); }
   50%      { transform: translateY(-22px) rotate(180deg); }
 }
+/* smaller, softer scene behind the text on tablets and phones */
+@media (max-width: 960px) {
+  .hero-scene {
+    width: 260px;
+    height: 260px;
+    margin-top: -130px;
+    right: -40px;
+    top: 38%;
+    opacity: 0.35;
+    transform: scale(0.8);
+  }
+}
+
+/* respect people who turn motion off */
+@media (prefers-reduced-motion: reduce) {
+  .cube,
+  .cube-core,
+  .ring,
+  .shape {
+    animation: none;
+  }
+}

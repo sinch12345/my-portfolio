@@ -1,0 +1,19 @@
+/* ===== Theme refresh: brighter and more colorful ===== */
+:root {
+  --bg: #061236;
+  --bg-soft: #0d2166;
+  --cobalt-glow: rgba(46, 118, 255, 0.6);
+  --text-muted: #c4cfee;
+  --border: rgba(255, 255, 255, 0.16);
+}
+
+body {
+  background:
+    radial-gradient(900px 600px at 10% -5%, rgba(21, 88, 201, 0.9), transparent 65%),
+    radial-gradient(800px 600px at 100% 100%, rgba(21, 88, 201, 0.6), transparent 60%),
+    var(--bg);
+  background-attachment: fixed;
+}
+
+header { background: rgba(6, 18, 54, 0.55); }
+.nav-links a { color: #dbe3f8; }

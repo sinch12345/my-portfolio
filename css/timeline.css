@@ -88,3 +88,32 @@
   margin-top: 0.4rem;
   font-size: 0.95rem;
 }
+
+/* the line draws itself, then entries slide in */
+@keyframes tl-draw {
+  from { transform: scaleY(0); }
+  to   { transform: scaleY(1); }
+}
+
+@keyframes tl-slide {
+  from { opacity: 0; transform: translateX(-30px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+.page.active .timeline::before {
+  transform-origin: top;
+  animation: tl-draw 1.2s cubic-bezier(0.2, 0.8, 0.2, 1) 0.2s both;
+}
+
+.page.active .tl-item {
+  animation: tl-slide 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.page.active .tl-item:nth-child(1) { animation-delay: 0.35s; }
+.page.active .tl-item:nth-child(2) { animation-delay: 0.6s; }
+.page.active .tl-item:nth-child(3) { animation-delay: 0.85s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .page.active .timeline::before,
+  .page.active .tl-item { animation: none; }
+}

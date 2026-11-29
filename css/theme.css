@@ -1,17 +1,20 @@
 /* ===== Theme: Quiet Editorial ===== */
+
 :root {
-  --bg: #faf9f6;
-  --bg-soft: #ffffff;
-  --ink: #15171a;
-  --rose: #1f5d50;          /* main accent: deep green */
-  --blush: #e8f0ed;         /* soft tint of the accent */
-  --rose-glow: rgba(31, 93, 80, 0.18);
-  --blush-glow: rgba(31, 93, 80, 0.12);
-  --text: #15171a;
-  --text-muted: #5b6068;
-  --border: #e3e1da;
+  --bg: #f4efe6;
+  --bg-soft: #fffdf8;
+  --ink: #15130f;
+  --rose: #cf4520;          /* ember: main accent */
+  --blush: #f8e2d8;         /* soft ember tint */
+  --teal: #0e5a5a;          /* second accent */
+  --gold: #b8862b;
+  --rose-glow: rgba(207, 69, 32, 0.2);
+  --blush-glow: rgba(207, 69, 32, 0.12);
+  --text: #15130f;
+  --text-muted: #5e574c;
+  --border: #ddd5c6;
   --font-body: 'Inter', system-ui, sans-serif;
-  --font-heading: 'Newsreader', Georgia, serif;
+  --font-heading: 'Fraunces', Georgia, serif;
 }
 
 ::selection { background: var(--rose); color: #fff; }

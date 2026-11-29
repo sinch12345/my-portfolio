@@ -1,0 +1,92 @@
+/* ===== GitHub Activity ===== */
+.gh-activity {
+  margin-top: 3.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border);
+}
+
+.gh-title {
+  margin-bottom: 1.4rem;
+  font-size: 1.5rem;
+  color: var(--ink);
+}
+
+.gh-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.gh-stat {
+  padding: 1.2rem;
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--rose);
+  border-radius: 12px;
+}
+
+.gh-stat:nth-child(2) { border-top-color: var(--teal); }
+.gh-stat:nth-child(3) { border-top-color: var(--gold); }
+
+.gh-stat strong {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 2.2rem;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.gh-stat span {
+  display: block;
+  margin-top: 0.4rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.gh-repos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+.gh-repo {
+  display: block;
+  padding: 1.2rem;
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gh-repo:hover {
+  transform: translateY(-4px);
+  border-color: var(--rose);
+  box-shadow: 0 10px 26px rgba(21, 19, 15, 0.08);
+}
+
+.gh-repo-name {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  color: var(--ink);
+}
+
+.gh-repo-desc {
+  display: block;
+  margin: 0.4rem 0 0.8rem;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.gh-repo-meta {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--teal);
+}
+
+.gh-error {
+  color: var(--text-muted);
+}

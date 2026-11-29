@@ -93,52 +93,9 @@ const interactiveSelector = "a, button, .btn, .skill-card, .project-row, .panel-
     }
   });
 
-    // click burst
-  window.addEventListener("mousedown", (e) => {
-    document.body.classList.add("cursor-down");
+    
 
-    if (prefersReducedMotion) return;
-
-    const count = 10;
-    for (let i = 0; i < count; i++) {
-      const spark = document.createElement("span");
-      spark.className = "click-spark";
-      const angle = (Math.PI * 2 * i) / count;
-      const distance = 40 + Math.random() * 30;
-      spark.style.left = `${e.clientX}px`;
-      spark.style.top = `${e.clientY}px`;
-      spark.style.setProperty("--dx", `${Math.cos(angle) * distance}px`);
-      spark.style.setProperty("--dy", `${Math.sin(angle) * distance}px`);
-      spark.style.background = i % 2 === 0 ? "var(--blush)" : "var(--rose)";
-      document.body.appendChild(spark);
-      spark.addEventListener("animationend", () => spark.remove());
-    }
-  });
-
-  window.addEventListener("mouseup", () => {
-    document.body.classList.remove("cursor-down");
-  });
-
-    // spark trail
-  let lastTrail = 0;
-  let trailToggle = false;
-
-  window.addEventListener("mousemove", (e) => {
-    if (prefersReducedMotion) return;
-
-    const now = performance.now();
-    if (now - lastTrail < 35) return; // throttle so it stays smooth
-    lastTrail = now;
-
-    const dot = document.createElement("span");
-    dot.className = "trail-dot";
-    dot.style.left = `${e.clientX}px`;
-    dot.style.top = `${e.clientY}px`;
-    dot.style.background = trailToggle ? "var(--blush)" : "var(--rose)";
-    trailToggle = !trailToggle;
-    document.body.appendChild(dot);
-    dot.addEventListener("animationend", () => dot.remove());
-  });
+  
 }
 
 // ===== Page Router =====

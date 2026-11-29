@@ -912,3 +912,27 @@ body.panel-open .panel-content > *:nth-child(8) { animation-delay: 0.74s; }
 @media (max-width: 760px) {
   .project-panel { padding: 4rem 1.4rem 2rem; }
 }
+
+/* ===== Hero 3D Scene ===== */
+.hero {
+  position: relative;
+}
+
+.hero-scene {
+  position: absolute;
+  top: 50%;
+  right: 4%;
+  width: 400px;
+  height: 400px;
+  margin-top: -200px;
+  perspective: 900px;
+  pointer-events: none;
+}
+
+.scene-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.25s ease-out;
+}

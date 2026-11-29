@@ -1,0 +1,90 @@
+/* ===== Timeline ===== */
+.timeline-wrap {
+  margin-top: 3.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border);
+}
+
+.timeline-title {
+  margin-bottom: 2rem;
+  font-size: 1.5rem;
+  color: var(--ink);
+}
+
+.timeline {
+  position: relative;
+  padding-left: 2.2rem;
+}
+
+/* the vertical line */
+.timeline::before {
+  content: "";
+  position: absolute;
+  top: 6px;
+  bottom: 6px;
+  left: 6px;
+  width: 2px;
+  background: linear-gradient(var(--rose), var(--teal));
+  border-radius: 2px;
+}
+
+.tl-item {
+  position: relative;
+  padding-bottom: 2.4rem;
+}
+
+.tl-item:last-child {
+  padding-bottom: 0;
+}
+
+/* the dot on the line */
+.tl-item::before {
+  content: "";
+  position: absolute;
+  top: 6px;
+  left: -2.2rem;
+  width: 14px;
+  height: 14px;
+  background: var(--bg);
+  border: 3px solid var(--rose);
+  border-radius: 50%;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.tl-item:hover::before {
+  transform: scale(1.35);
+  background: var(--rose);
+}
+
+.tl-item:nth-child(2)::before { border-color: var(--teal); }
+.tl-item:nth-child(2):hover::before { background: var(--teal); }
+.tl-item:nth-child(3)::before { border-color: var(--gold); }
+.tl-item:nth-child(3):hover::before { background: var(--gold); }
+
+.tl-date {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--teal);
+}
+
+.tl-role {
+  margin-top: 0.3rem;
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.tl-place {
+  margin-top: 0.1rem;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.tl-desc {
+  margin-top: 0.4rem;
+  font-size: 0.95rem;
+}

@@ -297,3 +297,29 @@ if (sceneInner && hasFinePointer && !prefersReducedMotion) {
       `rotateY(${x * 22}deg) rotateX(${-y * 22}deg)`;
   });
 }
+// ===== Contact Form =====
+const contactForm = document.getElementById("contact-form");
+const formStatus = document.getElementById("form-status");
+
+if (contactForm) {
+  contactForm.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    formStatus.className = "form-status";
+    formStatus.textContent = "Sending...";
+
+    try {
+      const res = await fetch(contactForm.action, {
+        method: "POST",
+        body: new FormData(contactForm),
+        headers: { Accept: "application/json" }
+      });
+      if (!res.ok) throw new Error("Request failed");
+      contactForm.reset();
+      formStatus.classList.add("ok");
+      formStatus.textContent = "Thanks! I’ll reply soon.";
+    } catch (err) {
+      formStatus.classList.add("error");
+      formStatus.textContent = "Something went wrong. Please email me directly.";
+    }
+  });
+}

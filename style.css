@@ -972,3 +972,16 @@ body.panel-open .panel-content > *:nth-child(8) { animation-delay: 0.74s; }
   background: rgba(212, 255, 36, 0.12);
   box-shadow: inset 0 0 18px rgba(212, 255, 36, 0.35), 0 0 20px var(--lime-glow);
 }
+
+@keyframes cube-spin {
+  from { transform: rotateX(-25deg) rotateY(0deg); }
+  to   { transform: rotateX(-25deg) rotateY(360deg); }
+}
+
+@keyframes core-spin {
+  from { transform: rotateX(0deg) rotateY(360deg) rotateZ(0deg); }
+  to   { transform: rotateX(360deg) rotateY(0deg) rotateZ(360deg); }
+}
+
+.cube       { animation: cube-spin 18s linear infinite; }
+.cube-core  { animation: core-spin 9s linear infinite; }

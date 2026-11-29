@@ -936,3 +936,39 @@ body.panel-open .panel-content > *:nth-child(8) { animation-delay: 0.74s; }
   transform-style: preserve-3d;
   transition: transform 0.25s ease-out;
 }
+.cube {
+  --s: 180px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: var(--s);
+  height: var(--s);
+  margin: calc(var(--s) / -2) 0 0 calc(var(--s) / -2);
+  transform-style: preserve-3d;
+}
+
+.cube-face {
+  position: absolute;
+  inset: 0;
+  border: 1.5px solid var(--cobalt);
+  background: rgba(21, 88, 201, 0.1);
+  box-shadow: inset 0 0 30px rgba(21, 88, 201, 0.4), 0 0 24px var(--cobalt-glow);
+}
+
+.cube-face.front  { transform: translateZ(calc(var(--s) / 2)); }
+.cube-face.back   { transform: rotateY(180deg) translateZ(calc(var(--s) / 2)); }
+.cube-face.right  { transform: rotateY(90deg) translateZ(calc(var(--s) / 2)); }
+.cube-face.left   { transform: rotateY(-90deg) translateZ(calc(var(--s) / 2)); }
+.cube-face.top    { transform: rotateX(90deg) translateZ(calc(var(--s) / 2)); }
+.cube-face.bottom { transform: rotateX(-90deg) translateZ(calc(var(--s) / 2)); }
+
+/* the small lime cube inside */
+.cube-core {
+  --s: 70px;
+}
+
+.cube-core .cube-face {
+  border-color: var(--lime);
+  background: rgba(212, 255, 36, 0.12);
+  box-shadow: inset 0 0 18px rgba(212, 255, 36, 0.35), 0 0 20px var(--lime-glow);
+}

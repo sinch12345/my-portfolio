@@ -1,0 +1,27 @@
+/* ===== Theme: Sunny Paper ===== */
+:root {
+  --bg: #fff6e5;
+  --bg-soft: #ffffff;
+  --ink: #1b1a17;
+  --rose: #ff5a36;
+  --blush: #ffd23f;
+  --lilac: #bba8ff;
+  --mint: #86e3b8;
+  --sky: #9ed8ff;
+  --peach: #ffb9a3;
+  --rose-glow: rgba(255, 90, 54, 0.35);
+  --blush-glow: rgba(255, 210, 63, 0.6);
+  --text: #1b1a17;
+  --text-muted: #5c564b;
+  --border: rgba(27, 26, 23, 0.16);
+  --font-body: 'DM Sans', system-ui, sans-serif;
+  --font-heading: 'Bricolage Grotesque', system-ui, sans-serif;
+}
+
+::selection { background: var(--rose); color: #fff; }
+
+body {
+  background-color: var(--bg);
+  background-image: radial-gradient(rgba(27, 26, 23, 0.09) 1.2px, transparent 1.2px);
+  background-size: 22px 22px;
+}

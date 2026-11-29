@@ -79,3 +79,50 @@ header { background: rgba(255, 246, 229, 0.88); border-bottom: 2px solid var(--i
 .btn-outline:hover { background: var(--blush); box-shadow: 6px 6px 0 var(--ink); }
 
 .btn:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 var(--ink); }
+
+/* --- Skill cards: each one a different color --- */
+.skill-card {
+  background: var(--bg-soft);
+  border: 2.5px solid var(--ink);
+  border-radius: 22px;
+  box-shadow: 6px 6px 0 var(--ink);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+.skill-card:nth-child(6n+1) { background: var(--lilac); }
+.skill-card:nth-child(6n+2) { background: var(--mint); }
+.skill-card:nth-child(6n+3) { background: var(--blush); }
+.skill-card:nth-child(6n+4) { background: var(--peach); }
+.skill-card:nth-child(6n+5) { background: var(--sky); }
+.skill-card:nth-child(6n+6) { background: var(--bg-soft); }
+.skill-card h3 { color: var(--ink); font-weight: 800; }
+.skill-card li { color: var(--ink); }
+.skill-card li::before { color: var(--ink); }
+.skill-card:hover { border-color: var(--ink); box-shadow: 10px 10px 0 var(--ink); }
+.skill-card::after {
+  background: radial-gradient(circle 140px at var(--mx, 50%) var(--my, 50%), rgba(255, 255, 255, 0.55), transparent 70%);
+}
+
+/* --- Project rows --- */
+.project-list { border-top: 2.5px solid var(--ink); }
+.project-row { color: var(--ink); border-bottom: 2.5px solid var(--ink); }
+.project-row::before { background: var(--blush); }
+.project-row::after { display: none; }
+.project-num { -webkit-text-stroke: 2px var(--ink); }
+.project-tags span { color: var(--ink); background: var(--bg-soft); border: 2px solid var(--ink); }
+.project-arrow { color: var(--ink); background: var(--blush); border: 2.5px solid var(--ink); }
+
+.project-row:hover .project-num,
+.project-row:focus-visible .project-num {
+  color: var(--rose);
+  -webkit-text-stroke-color: var(--ink);
+  text-shadow: none;
+}
+.project-row:hover .project-tags span { color: var(--ink); border-color: var(--ink); }
+.project-row:hover .project-arrow,
+.project-row:focus-visible .project-arrow {
+  color: #fff;
+  background: var(--rose);
+  border-color: var(--ink);
+  box-shadow: 3px 3px 0 var(--ink);
+}

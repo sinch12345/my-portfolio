@@ -1039,3 +1039,50 @@ body.panel-open .panel-content > *:nth-child(8) { animation-delay: 0.74s; }
   from { transform: rotateY(72deg) rotateZ(0deg); }
   to   { transform: rotateY(72deg) rotateZ(-360deg); }
 }
+
+.shape {
+  position: absolute;
+  display: block;
+}
+
+.shape-orb {
+  top: 6%;
+  right: 8%;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, #f3ffb0, var(--lime));
+  box-shadow: 0 0 30px var(--lime-glow);
+  animation: bob 5s ease-in-out infinite;
+}
+
+.shape-orb-small {
+  bottom: 10%;
+  left: 6%;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, #7aa8ff, var(--cobalt));
+  box-shadow: 0 0 24px var(--cobalt-glow);
+  animation: bob 6.5s ease-in-out infinite reverse;
+}
+
+.shape-square {
+  bottom: 18%;
+  right: 4%;
+  width: 40px;
+  height: 40px;
+  border: 2px solid var(--lime);
+  box-shadow: 0 0 18px var(--lime-glow);
+  animation: bob-spin 8s ease-in-out infinite;
+}
+
+@keyframes bob {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-26px); }
+}
+
+@keyframes bob-spin {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50%      { transform: translateY(-22px) rotate(180deg); }
+}

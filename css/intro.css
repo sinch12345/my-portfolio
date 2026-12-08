@@ -1,0 +1,74 @@
+/* ===== Intro screen ===== */
+.intro {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 2rem clamp(1.5rem, 5vw, 4rem);
+  color: var(--bg);
+  background: var(--ink);
+}
+
+html.show-intro .intro { display: flex; }
+html.show-intro,
+html.show-intro body { overflow: hidden; }
+
+.intro-inner {
+  margin: auto 0;
+}
+
+/* each word is masked, so it rises out of a hidden line */
+.intro-line {
+  overflow: hidden;
+  padding-bottom: 0.08em;
+}
+
+.intro-word {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: clamp(4rem, 15vw, 11rem);
+  font-weight: 500;
+  line-height: 0.95;
+  letter-spacing: -0.04em;
+}
+
+.intro-line:nth-child(2) .intro-word { color: var(--rose); }
+
+.intro-role {
+  margin-top: 1.4rem;
+  max-width: none;
+  font-size: 0.85rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(244, 239, 230, 0.6);
+}
+
+.intro-footer {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.intro-count {
+  min-width: 3ch;
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.intro-bar {
+  flex: 1;
+  height: 2px;
+  background: rgba(244, 239, 230, 0.2);
+}
+
+.intro-bar-fill {
+  display: block;
+  height: 100%;
+  background: var(--rose);
+  transform: scaleX(0);
+  transform-origin: left;
+}
